@@ -10,7 +10,7 @@ Uint8List asUint8List(List<int> bytes) {
   return Uint8List.fromList(bytes);
 }
 
-/// True if succesful.
+/// True if successful.
 bool isHttpStatusCodeSuccessful(int statusCode) => statusCode < 400;
 
 /// Convert data to a string
